@@ -12,5 +12,5 @@ User applications can be written using MPLAB/XC8.  The following compilation opt
 The utility provided in the ./tools/ subdirectory converts a .hex file into a CRC-14 protected binary image:
 
 ```
-454hex2bin foo.hex foo.dfu
+454hex2dfu foo.hex foo.dfu
 ```
